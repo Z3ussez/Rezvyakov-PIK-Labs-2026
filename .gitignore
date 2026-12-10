@@ -3,5 +3,5 @@ __pycache__/
 *.py[cod]
 *.dSYM/
 .vscode/
-lab2/
-lab3/
+.venv/
+venv/
