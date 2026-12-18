@@ -1,0 +1,109 @@
+﻿rank,mountain_name,elevation_m,prominence_m,mountain_range,country,first_ascent_year,decade
+1,Mount Everest,8849.0,8849.0,Mahalangur Himalaya,"China, Nepal",1953,1950
+2,K2,8611.0,4020.0,Baltoro Karakoram,"China, Pakistan",1954,1950
+3,Kangchenjunga,8586.0,3922.0,Kangchenjunga Himalaya,"India, Nepal",1955,1950
+4,Lhotse,8516.0,610.0,Mahalangur Himalaya,"China, Nepal",1956,1950
+5,Makalu,8485.0,2378.0,Mahalangur Himalaya,"China, Nepal",1955,1950
+6,Cho Oyu,8188.0,2340.0,Mahalangur Himalaya,"China, Nepal",1954,1950
+7,Dhaulagiri I,8167.0,3357.0,Dhaulagiri Himalaya,Nepal,1960,1960
+8,Manaslu,8163.0,3092.0,Manaslu Himalaya,Nepal,1956,1950
+9,Nanga Parbat,8126.0,4608.0,Nanga Parbat Himalaya,Pakistan,1953,1950
+10,Annapurna I,8091.0,2984.0,Annapurna Himalaya,Nepal,1950,1950
+11,Gasherbrum I,8080.0,2155.0,Baltoro Karakoram,"China, Pakistan",1958,1950
+12,Broad Peak,8051.0,1701.0,Baltoro Karakoram,"China, Pakistan",1957,1950
+13,Gasherbrum II,8035.0,1524.0,Baltoro Karakoram,"China, Pakistan",1956,1950
+14,Shishapangma,8027.0,2897.0,Jugal Himalaya,China,1964,1960
+15,Gyachung Kang,7952.0,672.0,Mahalangur Himalaya,"China, Nepal",1964,1960
+16,Annapurna II,7937.0,2437.0,Annapurna Himalaya,Nepal,1960,1960
+17,Gasherbrum IV,7932.0,712.0,Baltoro Karakoram,Pakistan,1958,1950
+18,Himalchuli,7893.0,1633.0,Manaslu Himalaya,Nepal,1960,1960
+19,Distaghil Sar,7884.0,2525.0,Hispar Karakoram,Pakistan,1960,1960
+20,Ngadi Chuli,7871.0,1011.0,Manaslu Himalaya,Nepal,1979,1970
+21,Khunyang Chhish,7823.0,1765.0,Hispar Karakoram,Pakistan,1971,1970
+22,Masherbrum,7821.0,2457.0,Masherbrum Karakoram,Pakistan,1960,1960
+23,Nanda Devi,7817.0,3139.0,Garhwal Himalaya,India,1936,1930
+24,Chomo Lonzo,7804.0,590.0,Mahalangur Himalaya,China,1954,1950
+25,Batura Sar,7795.0,3118.0,Batura Karakoram,Pakistan,1976,1970
+26,Rakaposhi,7788.0,2818.0,Rakaposhi-Haramosh Karakoram,Pakistan,1958,1950
+27,Namcha Barwa,7782.0,4106.0,Assam Himalaya,China,1992,1990
+28,Kanjut Sar,7760.0,1660.0,Hispar Karakoram,Pakistan,1959,1950
+29,Kamet,7756.0,2825.0,Garhwal Himalaya,India,1931,1930
+30,Dhaulagiri II,7751.0,2397.0,Dhaulagiri Himalaya,Nepal,1971,1970
+31,Saltoro Kangri,7742.0,2160.0,Saltoro Karakoram,"India, Pakistan",1962,1960
+32,Kumbhakarna,7711.0,1036.0,Kangchenjunga Himalaya,Nepal,1962,1960
+33,Tirich Mir,7708.0,3910.0,Hindu Kush,Pakistan,1950,1950
+34,Gurla Mandhata,7694.0,2788.0,Nalakankar Himalaya,China,1985,1980
+35,Saser Kangri I,7672.0,2304.0,Saser Karakoram,India,1973,1970
+36,Chogolisa,7665.0,1624.0,Masherbrum Karakoram,Pakistan,1975,1970
+37,Kongur Tagh,7649.0,3585.0,Kongur Shan (Eastern Pamirs),China,1981,1980
+38,Shispare,7611.0,1240.0,Batura Karakoram,Pakistan,1974,1970
+39,Trivor,7577.0,997.0,Hispar Karakoram,Pakistan,1960,1960
+40,Gangkhar Puensum,7570.0,2995.0,Kula Kangri Himalaya,"Bhutan, China",,
+41,Gongga Shan,7556.0,3642.0,Daxue Mountains (Hengduan Shan),China,1932,1930
+42,Annapurna III,7555.0,703.0,Annapurna Himalaya,Nepal,1961,1960
+43,Skyang Kangri,7545.0,1085.0,Baltoro Karakoram,"China, Pakistan",1976,1970
+44,Changtse,7543.0,514.0,Mahalangur Himalaya,China,1982,1980
+45,Kula Kangri,7538.0,1654.0,Kula Kangri Himalaya,"Bhutan, China",1986,1980
+46,Kongur Tiube,7530.0,840.0,Kongur Shan (Eastern Pamirs),China,1956,1950
+47,Mamostong Kangri,7516.0,1803.0,Rimo Karakoram,India,1984,1980
+48,Saser Kangri II E,7513.0,1458.0,Saser Karakoram,India,2011,2010
+49,Muztagh Ata,7546.0,2698.0,Muztagata (Eastern Pamirs),China,1956,1950
+50,Ismoil Somoni Peak,7495.0,3402.0,Pamir (Academy of Sciences Range),Tajikistan,1933,1930
+51,Saser Kangri III,7495.0,835.0,Saser Karakoram,India,1986,1980
+52,Noshaq,7492.0,2024.0,Hindu Kush,"Afghanistan, Pakistan",1960,1960
+53,Pumari Chhish,7492.0,884.0,Hispar Karakoram,Pakistan,1979,1970
+54,Passu Sar,7476.0,647.0,Batura Karakoram,Pakistan,1994,1990
+55,Yukshin Gardan Sar,7469.0,1374.0,Hispar Karakoram,Pakistan,1984,1980
+56,Teram Kangri I,7462.0,1703.0,Siachen Karakoram,"China, India",1975,1970
+57,Jongsong Peak,7462.0,1298.0,Kangchenjunga Himalaya,"China, India, Nepal",1930,1930
+58,Malubiting,7458.0,2193.0,Rakaposhi-Haramosh Karakoram,Pakistan,1971,1970
+59,Gangapurna,7455.0,563.0,Annapurna Himalaya,Nepal,1965,1960
+60,Jengish Chokusu,7439.0,4148.0,Tian Shan,"China, Kyrgyzstan",1956,1950
+61,K12,7428.0,1978.0,Saltoro Karakoram,"India, Pakistan",1974,1970
+62,Yangra,7422.0,2352.0,Ganesh Himalaya,"China, Nepal",1955,1950
+63,Sia Kangri,7422.0,642.0,Siachen Karakoram,"China, Pakistan",1934,1930
+64,Momhil Sar,7414.0,907.0,Hispar Karakoram,Pakistan,1964,1960
+65,Kabru North,7412.0,720.0,Kangchenjunga Himalaya,"India, Nepal",1994,1990
+66,Skil Brum,7410.0,1152.0,Baltoro Karakoram,Pakistan,1957,1950
+67,Haramosh Peak,7409.0,2277.0,Rakaposhi-Haramosh Karakoram,Pakistan,1958,1950
+68,Istor-o-Nal,7403.0,1043.0,Hindu Kush,Pakistan,1969,1960
+69,Ghent Kangri,7401.0,1493.0,Saltoro Karakoram,"India, Pakistan",1961,1960
+70,Ultar,7388.0,688.0,Batura Karakoram,Pakistan,1996,1990
+71,Rimo I,7385.0,1428.0,Rimo Karakoram,India,1988,1980
+72,Churen Himal,7385.0,650.0,Dhaulagiri Himalaya,Nepal,1970,1970
+73,Teram Kangri III,7382.0,520.0,Siachen Karakoram,"China, India",1979,1970
+74,Sherpi Kangri,7380.0,1320.0,Saltoro Karakoram,Pakistan,1976,1970
+75,Labuche Kang,7367.0,1957.0,Labuche Himalaya,China,1987,1980
+76,Kirat Chuli,7362.0,1168.0,Kangchenjunga Himalaya,"India, Nepal",1939,1930
+77,Saraghrar,7349.0,1979.0,Hindu Kush,Pakistan,1959,1950
+78,Jomolhari,7326.0,2341.0,Jomolhari Himalaya,"Bhutan, China",1937,1930
+79,Chamlang,7321.0,1241.0,Mahalangur Himalaya,Nepal,1961,1960
+80,Chongtar,7315.0,1295.0,Baltoro Karakoram,China,1994,1990
+81,Baltoro Kangri,7312.0,1140.0,Masherbrum Karakoram,Pakistan,1963,1960
+82,Siguang Ri,7309.0,669.0,Mahalangur Himalaya,China,1989,1980
+83,The Crown,7295.0,1919.0,Yengisogat Karakoram,China,1993,1990
+84,Gyala Peri,7294.0,2942.0,Assam Himalaya,China,1986,1980
+85,Porong Ri,7292.0,512.0,Langtang Himalaya,China,1982,1980
+86,Baintha Brakk,7285.0,1891.0,Panmah Karakoram,Pakistan,1977,1970
+87,Yutmaru Sar,7283.0,680.0,Hispar Karakoram,Pakistan,1980,1980
+88,K6,7282.0,1962.0,Masherbrum Karakoram,Pakistan,1970,1970
+89,Kangpenqing,7281.0,1345.0,Himalaya,China,1982,1980
+90,Muztagh Tower,7276.0,1710.0,Baltoro Karakoram,"China, Pakistan",1956,1950
+91,Mana Peak,7272.0,732.0,Garhwal Himalaya,India,1937,1930
+92,Diran,7266.0,1329.0,Rakaposhi-Haramosh Karakoram,Pakistan,1968,1960
+93,Labuche Kang III,7250.0,570.0,Labuche Himalaya,China,,
+94,Putha Hiunchuli,7246.0,1151.0,Dhaulagiri Himalaya,Nepal,1954,1950
+95,Apsarasas Kangri,7245.0,607.0,Siachen Karakoram,"China, India",,
+96,Mukut Parbat,7242.0,683.0,Garhwal Himalaya,"China, India",1951,1950
+97,Rimo III,7233.0,613.0,Rimo Karakoram,India,1985,1980
+98,Langtang Lirung,7227.0,1534.0,Langtang Himalaya,Nepal,1978,1970
+99,Karjiang,7221.0,895.0,Kula Kangri Himalaya,China,2024,2020
+100,Annapurna Dakshin (Annapurna South),7219.0,769.0,Annapurna Himalaya,Nepal,1964,1960
+101,Khartaphu,7213.0,712.0,Mahalangur Himalaya,China,1935,1930
+102,Tongshanjiabu,7207.0,1757.0,Lunana Himalaya,"Bhutan, China",,
+103,Malangutti Sar,7207.0,507.0,Hispar Karakoram,Pakistan,1985,1980
+104,Noijin Kangsang,7206.0,2160.0,Nagarze Himalaya,China,1986,1980
+105,Langtang Ri,7205.0,665.0,Langtang Himalaya,"China, Nepal",1981,1980
+106,Kangphu Kang,7204.0,1244.0,Lunana Himalaya,"Bhutan, China",2002,2000
+107,Singhi Kangri,7202.0,730.0,Siachen Karakoram,"China, India",1976,1970
+108,Lupghar Sar,7200.0,730.0,Hispar Karakoram,Pakistan,1979,1970

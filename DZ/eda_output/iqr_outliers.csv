@@ -1,0 +1,7 @@
+﻿feature,mountain_name,value,lower_bound,upper_bound
+elevation_m,Mount Everest,8849.0,6629.875,8446.875
+elevation_m,K2,8611.0,6629.875,8446.875
+elevation_m,Kangchenjunga,8586.0,6629.875,8446.875
+elevation_m,Lhotse,8516.0,6629.875,8446.875
+elevation_m,Makalu,8485.0,6629.875,8446.875
+prominence_m,Mount Everest,8849.0,-1491.5,4668.5

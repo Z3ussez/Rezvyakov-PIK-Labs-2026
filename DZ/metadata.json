@@ -1,0 +1,18 @@
+{
+  "source_url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+  "robots_url": "https://en.wikipedia.org/robots.txt",
+  "collected_at": "2026-12-18T11:25:25+03:00",
+  "records": 108,
+  "columns": [
+    "rank",
+    "mountain_name",
+    "elevation_m",
+    "prominence_m",
+    "mountain_range",
+    "country",
+    "first_ascent_year",
+    "decade"
+  ],
+  "delay_seconds": 1.0,
+  "selection": "Только числовые места рейтинга, без строк S"
+}

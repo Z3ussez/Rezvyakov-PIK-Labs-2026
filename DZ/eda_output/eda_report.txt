@@ -1,0 +1,119 @@
+ОТЧЁТ EDA — ВАРИАНТ 9: ВЫСОЧАЙШИЕ ГОРЫ МИРА
+
+Размер датасета: 108 строк × 8 столбцов
+
+Типы данных:
+rank                    Int64
+mountain_name          string
+elevation_m           float64
+prominence_m          float64
+mountain_range       category
+country              category
+first_ascent_year       Int64
+decade                  Int64
+
+Пропуски:
+rank                 0
+mountain_name        0
+elevation_m          0
+prominence_m         0
+mountain_range       0
+country              0
+first_ascent_year    4
+decade               4
+
+Доля пропусков:
+rank                 0.0%
+mountain_name        0.0%
+elevation_m          0.0%
+prominence_m         0.0%
+mountain_range       0.0%
+country              0.0%
+first_ascent_year    3.7%
+decade               3.7%
+
+Полные дубликаты: 0
+Дубликаты по mountain_name: 0
+
+Описательная статистика числовых признаков:
+       elevation_m  prominence_m  first_ascent_year   decade
+count       108.00        108.00              104.0    104.0
+mean       7579.93       1793.69            1967.35  1963.08
+std         350.19       1224.44              17.85     17.9
+min        7200.00        507.00             1930.0   1930.0
+25%        7311.25        818.50             1956.0   1950.0
+50%        7472.50       1529.00             1964.0   1960.0
+75%        7765.50       2358.50            1980.25   1980.0
+max        8849.00       8849.00             2024.0   2020.0
+
+
+Первые пять строк
+ rank mountain_name  elevation_m  prominence_m         mountain_range         country  first_ascent_year  decade
+    1 Mount Everest       8849.0        8849.0    Mahalangur Himalaya    China, Nepal               1953    1950
+    2            K2       8611.0        4020.0      Baltoro Karakoram China, Pakistan               1954    1950
+    3 Kangchenjunga       8586.0        3922.0 Kangchenjunga Himalaya    India, Nepal               1955    1950
+    4        Lhotse       8516.0         610.0    Mahalangur Himalaya    China, Nepal               1956    1950
+    5        Makalu       8485.0        2378.0    Mahalangur Himalaya    China, Nepal               1955    1950
+<class 'pandas.DataFrame'>
+RangeIndex: 108 entries, 0 to 107
+Data columns (total 8 columns):
+ #   Column             Non-Null Count  Dtype   
+---  ------             --------------  -----   
+ 0   rank               108 non-null    Int64   
+ 1   mountain_name      108 non-null    string  
+ 2   elevation_m        108 non-null    float64 
+ 3   prominence_m       108 non-null    float64 
+ 4   mountain_range     108 non-null    category
+ 5   country            108 non-null    category
+ 6   first_ascent_year  104 non-null    Int64   
+ 7   decade             104 non-null    Int64   
+dtypes: Int64(3), category(2), float64(2), string(1)
+memory usage: 6.1 KB
+        mountain_name    mountain_range   country
+count             108               108       108
+unique            108                35        14
+top     Mount Everest  Hispar Karakoram  Pakistan
+freq                1                10        30
+Асимметрия
+elevation_m          1.365
+prominence_m         2.172
+first_ascent_year    0.182
+decade               0.218
+Постоянные признаки: []
+Высоты, годы, номера и десятилетия прошли логическую проверку.
+Неизвестный год не заменяем средним, иначе появятся вымышленные восхождения. Такие вершины участвуют в анализе высот.
+КОРРЕЛЯЦИЯ И ГИПОТЕЗЫ
+Pearson elevation/prominence: 0.581
+Spearman elevation/prominence: 0.489
+
+H1: положительная связь высоты и проминенса — поддерживается выборкой (Spearman=0.489).
+H2: более половины вершин относятся к Himalaya/Karakoram — поддерживается выборкой (98/108 = 90.7%).
+
+Обе проверки описательные. Корреляция не доказывает причинность.
+Системы определены по словам Himalaya и Karakoram в названии хребта.
+           count     mean  median
+system                           
+Гималаи       50  7635.44  7500.0
+Каракорум     48  7535.27  7460.0
+Остальные     10  7516.70  7512.5
+Лидеры среди хребтов: Hispar Karakoram, Mahalangur Himalaya (по 10).
+Известно годов: 104. Максимум в 1950-х (27 первых восхождений).
+decade
+1930    10
+1940     0
+1950    27
+1960    20
+1970    20
+1980    18
+1990     6
+2000     1
+2010     1
+2020     1
+Выбросы IQR сохраняем: значения проходят логические проверки, а выборка специально включает самые высокие вершины.
+     feature mountain_name  value  lower_bound  upper_bound
+ elevation_m Mount Everest 8849.0     6629.875     8446.875
+ elevation_m            K2 8611.0     6629.875     8446.875
+ elevation_m Kangchenjunga 8586.0     6629.875     8446.875
+ elevation_m        Lhotse 8516.0     6629.875     8446.875
+ elevation_m        Makalu 8485.0     6629.875     8446.875
+prominence_m Mount Everest 8849.0    -1491.500     4668.500
